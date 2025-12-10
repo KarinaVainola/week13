@@ -1,0 +1,31 @@
+{
+  "Pealkiri": "Laura Kadakas",
+  "Alapealkiri": "Noor veebiarendaja ja disainihuviline",
+
+  "minust": [
+    "Tere! Olen Laura Kadakas, loominguline ja motiveeritud noor veebiarendaja, kellel on kirg visuaalselt puhta ja funktsionaalse disaini vastu.",
+    "Olen õppinud veebiarendust ja UX-disaini ning soovin tulevikus töötada arendustiimis, kus saan ühendada tehnilised ja loomingulised oskused.",
+    "Nimi: Laura Kadakas",
+    "Vanus: 21",
+    "Email: laura.kadakas@gmail.com",
+    "Telefon: +372 54872445"
+  ],
+
+  "haridus": {
+    "koolid": ["Tallinna Polütehnikum - Veebiarenduse eriala", "Tallinna 21. Kool - Reaalklass"],
+    "teadmised": ["Õppinud HTML, CSS, JavaScript, UX/UI disaini, Git ja projektijuhtimist.", "Osalesin mitmetel IT- ja disainiprojektidel, sealhulgas kooli veebilehe uuendamisel."]
+  },
+
+  "tookogemus": [
+    {
+      "pealkiri": "Praktikant/Front-End Arendaja - WebTech OÜ",
+      "kirjeldus": "Loodud lihtsaid veebilehti ja kampaanialehti. Toetasin disainerit Figma makettide üleviimisel koodiks. Õppisin tiimitööks kasutama GitHubi ja Trellot."
+    },
+    {
+      "pealkiri": "Vabatahtlik disainer - Noorteprojekt “Digitaalne Tulevik”",
+      "kirjeldus": "Kujundasin projekti logo ja visuaalse identiteedi. Aitasin korraldada sotsiaalmeedia kampaaniaid."
+    }
+  ],
+
+  "oskused": ["HTML", "CSS", "JavaScript", "Figma", "Git", "Responsive Design"]
+}
